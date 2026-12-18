@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'data' / 'regression' / 'release_catalog'
 RESULTS = ROOT / 'results' / 'regression' / 'release_catalog'
 FIGURES = RESULTS / 'figures'
-INK, BLUE, ORANGE = '#1d3043', '#006698', '#af4912'
+INK, BLUE, TEAL = '#222933', '#20486f', '#28796e'
 GRID, TICK = '#d6dfe4', '#627584'
 WIDTH = 3.50
 
@@ -45,7 +45,7 @@ def router_histograms():
 def router(histograms):
     fig, ax = chart(1.72)
     fig.subplots_adjust(left=.16, right=.99, bottom=.25, top=.96)
-    for version, shift, color, fill in [('2.4.2', -.19, ORANGE, '#fbe6d6'),
+    for version, shift, color, fill in [('2.4.2', -.19, TEAL, '#dcebe7'),
                                          ('2.6.2', .19, BLUE, BLUE)]:
         values = histograms[version]
         x = np.arange(len(values)) + shift
@@ -79,7 +79,7 @@ def contrast():
     curves = separations(x)
     for branch, label, pos, color, marker, ls in [
             ('reflected', 'Reflection', (.011, 1.19), BLUE, 'o', '-'),
-            ('plain', 'Shift', (.013, .036), ORANGE, 's', '--'),
+            ('plain', 'Shift', (.013, .036), TEAL, 's', '--'),
             ('direct', 'Direct', (.142, .0017), INK, '^', ':')]:
         values = [row['meta']['tv'] / row['choices'][branch]['scale'] for row in records]
         np.testing.assert_allclose(values, separations(np.array(angles))[branch], rtol=1e-9)
@@ -128,10 +128,10 @@ def interpolation(histograms):
                 mfc=face, ms=4.5, mew=1, label=name)
     for code, pos in enumerate(targets[:2]):
         y = predict(np.array([pos]))[0]
-        ax.vlines(pos, 0, y, lw=.9, ls='--', color=ORANGE)
+        ax.vlines(pos, 0, y, lw=.9, ls='--', color=TEAL)
         ax.annotate('Output ' + str(code), (pos, .153), xytext=(4, 0),
-                    textcoords='offset points', color=ORANGE, weight='bold')
-    ax.plot(targets[:2], predict(targets[:2]), color=ORANGE, ls='none', marker='D',
+                    textcoords='offset points', color=TEAL, weight='bold')
+    ax.plot(targets[:2], predict(targets[:2]), color=TEAL, ls='none', marker='D',
             ms=5.5, mec='white', mew=.65, label='Prediction')
     ax.set(xticks=[-1, 0, 1, 2], xlabel='Position on the reference grid (bins)',
            ylabel='Probability', xlim=(-1.1, 2.1), ylim=(0, .47), yticks=np.arange(5)/10)
@@ -147,7 +147,7 @@ def precision():
     ax.grid(False)
     ax.grid(axis='x', lw=.5, color=GRID)
     for step, name, color, marker, lift in [(1/32, 'Any switch', BLUE, 'o', .15),
-                                           (1/8, 'At least 1/8 turn', ORANGE, 's', -.15)]:
+                                           (1/8, 'At least 1/8 turn', TEAL, 's', -.15)]:
         rows = data[data.threshold == step].sort_values('precision')
         assert list(rows.precision) == [2, 3, 5] and rows.inputs.eq(303).all()
         np.testing.assert_allclose(rows.estimate, rows.moved / rows.inputs)
@@ -184,7 +184,7 @@ def localization():
     rows = np.arange(4)[::-1]
     for ax, title, values, ticks, color, marker, fmt in [
             (accuracy, 'Extra recoveries', net, [0, 100, 200, 300, 400], BLUE, 'o', 'd'),
-            (cost, 'Shots saved (%)', saved, [0, 25, 50, 75, 100], ORANGE, 's', '.1f')]:
+            (cost, 'Shots saved (%)', saved, [0, 25, 50, 75, 100], TEAL, 's', '.1f')]:
         ax.grid(False)
         ax.grid(axis='x', lw=.5, color=GRID)
         ax.set(xlim=(0, ticks[-1]), xticks=ticks, ylim=(-.55, 3.55), yticks=rows)
@@ -235,7 +235,7 @@ def noise():
                               ('decoder', 'Decoder and readout', decoder)]:
         subset = data[data.noise == regime]
         for method, name, color, marker, ls in [('bounded', 'Local fit', BLUE, 'o', '-'),
-                ('fourier', 'Fourier', ORANGE, 's', '--'), ('direct', 'Direct', INK, '^', ':')]:
+                ('fourier', 'Fourier', TEAL, 's', '--'), ('direct', 'Direct', INK, '^', ':')]:
             group = subset[subset.method == method].groupby('width')[['unique','certified']].sum()
             ax.plot(group.index, 100 * group.certified / group.unique,
                     color=color, marker=marker, lw=1.35, ls=ls, ms=4.4,
