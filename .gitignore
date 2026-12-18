@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+.env
+*.partial
+.DS_Store
+/data/regression/angles/bell_sweep_*_raw.json
+/src/regression/vendor/*
+!/src/regression/vendor/q_doctor/

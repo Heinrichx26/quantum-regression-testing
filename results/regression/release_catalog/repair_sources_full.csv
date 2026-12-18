@@ -1,0 +1,31 @@
+﻿panel,package,fix,pairs,changed_pairs,inputs,visible,unique,flips,scalar_pairs,scalar_inputs,scalar_visible,scalar_unique,scalar_flips,standalone,controlled,controlled_visible,nearest_miss,linear_miss,transport_miss,source,version,reference
+additional,Qiskit,copy,9,8,27,24,27,12,8,24,24,24,12,0,6,8,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/1.0/fix-blueprintcircuit-phase-7102043cf2e47e33.yaml,0.45.0,1.3.1
+additional,Qiskit,empty_gate,9,8,27,24,27,12,8,24,24,24,12,0,6,8,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/0.24/fix-unroll-custom-definitions-empty-definition-4fd175c035445540.yaml,0.23.3,0.24.2
+additional,Qiskit,template,9,8,45,40,45,25,8,40,40,40,25,0,7,8,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-template-optimization-global-phase-14537.yaml,2.4.2,2.6.2
+additional,Qiskit,unroll,9,8,27,24,9,4,8,24,24,8,4,0,6,8,1,1,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.4/fix-unroll-forloops-global-phase-d11047a5dce3ea03.yaml,1.3.1,2.4.2
+additional,Qiskit,x_rotation,9,9,27,27,11,11,9,27,27,11,11,0,9,9,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.2/fix-commcanc-phase-f68fbb428363f081.yaml,1.3.1,2.4.2
+fresh_full,Cirq,cz_shift,8,8,72,24,72,4,0,0,0,0,0,0,0,0,0,0,0,https://github.com/quantumlib/Cirq/pull/7071,1.4.1,1.5.0
+fresh_full,Cirq,matrix_phase,8,8,24,24,24,6,8,24,24,24,6,0,7,8,0,0,0,https://github.com/quantumlib/Cirq/pull/7118,1.4.1,1.5.0
+fresh_full,PennyLane,decomposition,8,8,40,40,40,10,8,40,40,40,10,0,4,8,0,0,0,https://github.com/PennyLaneAI/pennylane/pull/7244 https://github.com/PennyLaneAI/pennylane/pull/7270,0.41.1,0.42.0
+fresh_full,PennyLane,fusion,8,8,24,24,24,6,8,24,24,24,6,0,3,8,4,4,0,https://github.com/PennyLaneAI/pennylane/pull/7619,0.41.1,0.42.0
+fresh_full,PennyLane,product,8,8,40,40,35,35,8,40,40,35,35,0,8,8,0,0,0,https://github.com/PennyLaneAI/pennylane/pull/7671,0.41.1,0.42.0
+fresh_full,Qiskit,dag_roundtrip,8,8,40,40,40,10,8,40,40,40,10,0,4,8,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-16166-dag-global-phase.yaml,2.4.2,2.6.2
+fresh_full,Qiskit,identity,8,8,24,24,24,9,8,24,24,24,9,0,4,8,6,3,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.0/fix-pauli-evo-all-identity-b129acd854d8c391.yaml,1.3.1,2.4.2
+fresh_full,Qiskit,inverse,8,8,24,24,23,2,0,0,0,0,0,0,0,0,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/1.0/fix-parameterized-self-inverse-7cb2d68b273640f8.yaml,0.45.0,2.4.2
+fresh_full,Qiskit,layers,8,8,40,40,40,15,8,40,40,40,15,0,5,8,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-16271-basicswap-global-phase-2afecfbb1c8fa20d.yaml,2.4.2,2.6.2
+fresh_full,Qiskit,mcrz,8,8,72,24,72,3,0,0,0,0,0,0,0,0,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/0.25/fix-mcrz-relative-phase-6ea81a369f8bda38.yaml,0.23.3,0.24.2
+fresh_full,Qiskit,router,8,8,40,40,40,15,8,40,40,40,15,0,3,8,10,3,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-commuting-router-global-phase-16205.yaml,2.4.2,2.6.2
+full,Cirq,cz_shift,7,7,63,21,63,6,0,0,0,0,0,0,0,0,0,0,0,https://github.com/quantumlib/Cirq/pull/7071,1.4.1,1.5.0
+full,Cirq,matrix_phase,7,7,21,21,21,9,7,21,21,21,9,0,7,7,0,0,0,https://github.com/quantumlib/Cirq/pull/7118,1.4.1,1.5.0
+full,PennyLane,decomposition,7,6,35,30,35,10,6,30,30,30,10,0,4,6,0,0,0,https://github.com/PennyLaneAI/pennylane/pull/7244 https://github.com/PennyLaneAI/pennylane/pull/7270,0.41.1,0.42.0
+full,PennyLane,fusion,7,7,21,21,20,8,7,21,21,20,8,0,4,7,3,2,0,https://github.com/PennyLaneAI/pennylane/pull/7619,0.41.1,0.42.0
+full,PennyLane,issue5308,1,1,5,5,3,3,0,0,0,0,0,0,0,0,0,0,0,https://github.com/PennyLaneAI/pennylane/pull/7340,0.41.1,0.42.0
+full,PennyLane,product,7,7,35,35,25,25,7,35,35,25,25,0,7,7,0,0,0,https://github.com/PennyLaneAI/pennylane/pull/7671,0.41.1,0.42.0
+full,Qiskit,dag_roundtrip,7,7,35,35,35,15,7,35,35,35,15,0,5,7,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-16166-dag-global-phase.yaml,2.4.2,2.6.2
+full,Qiskit,identity,7,7,21,21,21,12,7,21,21,21,12,0,4,7,3,3,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.0/fix-pauli-evo-all-identity-b129acd854d8c391.yaml,1.3.1,2.4.2
+full,Qiskit,inverse,7,7,21,21,19,4,0,0,0,0,0,0,0,0,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/1.0/fix-parameterized-self-inverse-7cb2d68b273640f8.yaml,0.45.0,2.4.2
+full,Qiskit,layers,7,6,35,30,35,15,6,30,30,30,15,0,4,6,5,3,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-16271-basicswap-global-phase-2afecfbb1c8fa20d.yaml,2.4.2,2.6.2
+full,Qiskit,mcrz,7,7,63,21,63,5,0,0,0,0,0,0,0,0,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/0.25/fix-mcrz-relative-phase-6ea81a369f8bda38.yaml,0.23.3,0.24.2
+full,Qiskit,phase_run,1,1,3,3,3,3,1,3,3,3,3,0,1,1,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.6/fix-commutative-cancellation-p-u1-2pi-phase-f4d993f969fdc873.yaml,2.4.2,2.6.2
+full,Qiskit,router,7,7,35,35,35,20,7,35,35,35,20,0,4,7,5,3,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-commuting-router-global-phase-16205.yaml,2.4.2,2.6.2
+full,Qiskit,sxdg,1,1,5,4,1,0,0,0,0,0,0,0,0,0,0,0,0,https://github.com/Qiskit/qiskit/blob/fe4afe3c8268a9da0a23119dfe935cc1fc3c0981/releasenotes/notes/2.5/fix-commutative-cancellation-sxdg-12c52787870c18fb.yaml,2.5.0,2.6.2

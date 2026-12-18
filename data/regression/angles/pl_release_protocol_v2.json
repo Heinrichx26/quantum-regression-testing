@@ -1,0 +1,113 @@
+{
+  "versions": [
+    "0.41.1",
+    "0.42.0"
+  ],
+  "changes": {
+    "fusion": "PR7619",
+    "product": "PR7671",
+    "decomposition": "PR7244/7270",
+    "issue5308": "PR7340"
+  },
+  "jobs": [
+    [
+      "fusion",
+      0.01
+    ],
+    [
+      "fusion",
+      0.05
+    ],
+    [
+      "fusion",
+      0.1
+    ],
+    [
+      "fusion",
+      0.3
+    ],
+    [
+      "fusion",
+      0.6
+    ],
+    [
+      "fusion",
+      1.5707963267948966
+    ],
+    [
+      "fusion",
+      3.141592653589793
+    ],
+    [
+      "product",
+      0.01
+    ],
+    [
+      "product",
+      0.05
+    ],
+    [
+      "product",
+      0.1
+    ],
+    [
+      "product",
+      0.3
+    ],
+    [
+      "product",
+      0.6
+    ],
+    [
+      "product",
+      1.5707963267948966
+    ],
+    [
+      "product",
+      3.141592653589793
+    ],
+    [
+      "decomposition",
+      0.01
+    ],
+    [
+      "decomposition",
+      0.05
+    ],
+    [
+      "decomposition",
+      0.1
+    ],
+    [
+      "decomposition",
+      0.3
+    ],
+    [
+      "decomposition",
+      0.6
+    ],
+    [
+      "decomposition",
+      1.5707963267948966
+    ],
+    [
+      "decomposition",
+      3.141592653589793
+    ],
+    [
+      "issue5308",
+      1.5707963267948966
+    ]
+  ],
+  "repeats": 128,
+  "scope": "all contexts, controlled and standalone, XYZ on wire 0, matched blocks at 1024",
+  "smoke": "angle .3 and issue5308 also used in smoke, not an independent holdout",
+  "sha256": {
+    "pl_export": "a37359159d955aa202c047efda94f3212f693ada037cf2f28728fa73e4544fe2",
+    "pl_releases": "656b39f4343e23f49c12634fab9b2d7621c1c624e5be92af412ea9bf75254dd0",
+    "release_pairs": "0404bc7b5f15a5a46ded8407088695d68ae24fca03b86fe4f9229c3ba70324c0",
+    "detect_edit": "b8047747d98211cff392b727ead2ad79e26a782c6cfebf9c69e9203f589e5124",
+    "local_phase": "ac2e69bd27e5fcfd47a4c8924d5676632327f3ee58a02aea7ebf7b3686b9e06e",
+    "paired": "b737b702f222582742e42fa94bb8d378a8084f5cedf9b37e9736fa3900ab026a"
+  }
+}

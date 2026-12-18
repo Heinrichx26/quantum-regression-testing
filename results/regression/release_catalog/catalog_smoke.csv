@@ -1,0 +1,15 @@
+device,package,fix,panel,cases,changed,active,seconds,filename,digest,direct,plain,reflected
+jakarta,Qiskit,dag_roundtrip,smoke,6,2,6,0.9645799000281841,smoke_Qiskit_dag_roundtrip_jakarta.json,930d7bef901512deded046b46da324725dc486067e633e6064242a61cbfc210b,6,6,6
+jakarta,Qiskit,identity,smoke,6,2,6,0.8962610999587923,smoke_Qiskit_identity_jakarta.json,cb54ce53df4abe68e1d1c9f08a8f90b396d1d16daec34491dd9c0e484802332a,6,6,6
+jakarta,Qiskit,inverse,smoke,3,2,3,0.7255852000089362,smoke_Qiskit_inverse_jakarta.json,8b646c7ccc08e70a9315accb3e3ea14fbd0d7ad8c42eec31460425bb75576cca,3,3,3
+jakarta,Qiskit,layers,smoke,6,2,6,0.9669606999959797,smoke_Qiskit_layers_jakarta.json,c98a96c7a3702a7199eb0d5d648b5e6b9133bc18a44f576041e20682b4ffb719,6,6,6
+jakarta,Qiskit,mcrz,smoke,3,2,3,0.6694607000099495,smoke_Qiskit_mcrz_jakarta.json,2cb6679c463b6501fd316ac0cc116a02061d2d950fef78e86207e6e6224b2684,3,3,3
+jakarta,Qiskit,phase_run,smoke,6,1,5,0.5069632000522688,smoke_Qiskit_phase_run_jakarta.json,dc2cc8a810b19b2c35f64ca153cccdfc13ec185b9f16658c0882c21dd8f67301,5,5,5
+jakarta,Qiskit,router,smoke,6,2,6,0.7131027999566868,smoke_Qiskit_router_jakarta.json,eeb185041ca31ab2576d8829b9727c1558ec8299f9f9bdd38c5a0ec5205f7f48,6,6,6
+jakarta,Qiskit,sxdg,smoke,1,1,1,0.11041730002034456,smoke_Qiskit_sxdg_jakarta.json,c70db0513d16b05889f1b64f7233dfef240a0add7eb769c8903f2ecc91f08033,1,1,1
+jakarta,PennyLane,decomposition,smoke,6,2,6,0.729953300091438,smoke_PennyLane_decomposition_jakarta.json,3375a70363d0111346a545a1258980d5c9bc1696aac4ef7e3bcef24ddfa961b8,6,6,6
+jakarta,PennyLane,fusion,smoke,6,2,6,0.5722055999794975,smoke_PennyLane_fusion_jakarta.json,c116668d9f93b1bec962987fb2ae17b741c2c61a2764007bf6f1946c0cd0a567,6,6,6
+jakarta,PennyLane,issue5308,smoke,6,6,6,0.42339789995457977,smoke_PennyLane_issue5308_jakarta.json,cc3d9ec9e1aeea395bf1e8d0dcb2e649c6ddc52efbbf1731be60f84c06863cb2,6,6,6
+jakarta,PennyLane,product,smoke,6,2,6,0.6905385999707505,smoke_PennyLane_product_jakarta.json,197a50196da072f5da0feab856c07ae01714930dae587a88d9ae40c77fcee86b,6,6,6
+jakarta,Cirq,cz_shift,smoke,6,2,3,0.4435922000557184,smoke_Cirq_cz_shift_jakarta.json,a68eed2704ce6b40c6d9d89155955792703c6a322dd0a3c949a5d73f882a8962,3,3,3
+jakarta,Cirq,matrix_phase,smoke,6,2,6,0.5357746999943629,smoke_Cirq_matrix_phase_jakarta.json,18578cf00596da0e7adbfb2313827456c51091fb382239c834d92f12830268dd,6,6,6

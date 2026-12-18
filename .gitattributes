@@ -1,0 +1,6 @@
+# Preserve the exact bytes checked by the study protocols on every platform.
+* -text
+*.py diff=python
+*.gz binary
+*.zip binary
+*.pdf binary

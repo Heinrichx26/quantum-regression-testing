@@ -1,0 +1,53 @@
+{
+  "changes": {
+    "cz_shift": [
+      "#7071",
+      "1.4.1",
+      "1.5.0"
+    ],
+    "matrix_phase": [
+      "#7118",
+      "1.4.1",
+      "1.5.0"
+    ],
+    "reversed_wires": [
+      "#7482",
+      "1.5.0",
+      "1.6.1"
+    ]
+  },
+  "levels": {
+    "cz_shift": [
+      0.01,
+      0.05,
+      0.1,
+      0.3,
+      0.6,
+      1.0,
+      1.2
+    ],
+    "matrix_phase": [
+      0.01,
+      0.05,
+      0.1,
+      0.3,
+      0.6,
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "reversed_wires": [
+      0
+    ]
+  },
+  "repeats": 128,
+  "contexts": "CZ both target states, matrix standalone and controlled, XYZ. Exception audit separately.",
+  "smoke": "Includes the smoke inputs. Shared detection rules from the earlier version study.",
+  "sha256": {
+    "cirq_export": "8f3848a2d3cce207e8900bfe4f56e5a72ff2e3950bd9cf6336327f8d782aec42",
+    "cirq_releases": "bd4516d0dda973683af8ba31633cf83058c37866575d1ec82b7afc0c63bac0b6",
+    "pl_releases": "656b39f4343e23f49c12634fab9b2d7621c1c624e5be92af412ea9bf75254dd0",
+    "release_pairs": "0404bc7b5f15a5a46ded8407088695d68ae24fca03b86fe4f9229c3ba70324c0",
+    "local_phase": "ac2e69bd27e5fcfd47a4c8924d5676632327f3ee58a02aea7ebf7b3686b9e06e",
+    "paired": "b737b702f222582742e42fa94bb8d378a8084f5cedf9b37e9736fa3900ab026a"
+  }
+}

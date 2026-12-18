@@ -1,0 +1,6 @@
+device,package,fix,panel,cases,changed,active,seconds,filename,digest,direct,plain,reflected
+lagos,Qiskit,dag_roundtrip,full,42,13,41,4.607108399970457,full_Qiskit_dag_roundtrip_lagos.json,6d52b2412793491b615c46b27062cec9d91151b419aa88a8f9a3e908beb4fc82,23,23,8
+lagos,PennyLane,decomposition,full,42,12,42,4.579648600076325,full_PennyLane_decomposition_lagos.json,fe42dd1d4405e54a60fc89a65691c014e120d38346492bdd08f278770d163b06,38,38,38
+lagos,PennyLane,issue5308,full,6,6,6,0.5633191999513656,full_PennyLane_issue5308_lagos.json,c816f6c478e2ad3f58692f635ea1d55a70b5286863c18061170d918dce93b05a,6,6,6
+lagos,PennyLane,product,full,42,12,42,4.472443899954669,full_PennyLane_product_lagos.json,718767d40f3f74a66c583648bba4c41a5b8edfe3e7bb62389fa132e460ad0c53,42,42,42
+lagos,Cirq,cz_shift,full,42,14,21,3.532864399952814,full_Cirq_cz_shift_lagos.json,4bd7b7c37dd20508fcf7961d684d52dc7aef9f7b838bfe3735ca9cb33f21f222,21,21,21

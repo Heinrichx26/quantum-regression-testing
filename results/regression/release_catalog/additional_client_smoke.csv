@@ -1,0 +1,6 @@
+note,fix,value,wrong,reference,error,corrected,max_tv,visible,mode_change
+qiskit-main/releasenotes/notes/0.24/fix-unroll-custom-definitions-empty-definition-4fd175c035445540.yaml,empty_gate,0.3,0.23.3,0.24.2,0.29887626494719843,0.0,0.39219339738704934,True,False
+qiskit-main/releasenotes/notes/1.0/fix-blueprintcircuit-phase-7102043cf2e47e33.yaml,copy,0.3,0.45.0,1.3.1,0.21133743367987123,0.0,0.37830996762633806,True,False
+qiskit-main/releasenotes/notes/2.2/fix-commcanc-phase-f68fbb428363f081.yaml,x_rotation,0.3,1.3.1,2.4.2,1.3983334684994155,1.390792224438098e-16,0.927796710510477,True,True
+qiskit-main/releasenotes/notes/2.4/fix-unroll-forloops-global-phase-d11047a5dce3ea03.yaml,unroll,0.4487989505128276,1.3.1,2.4.2,0.4450418679126288,0.0,0.09487418255527506,True,False
+qiskit-main/releasenotes/notes/2.5/fix-template-optimization-global-phase-14537.yaml,template,0.7853981633974483,2.4.2,2.6.2,0.7653668647301797,0.0,0.9999999999999991,True,True
